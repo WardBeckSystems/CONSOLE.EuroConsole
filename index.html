@@ -100,7 +100,7 @@ code { font-size: 14px; }
   <h1>A modular analog console in Eurorack</h1>
   <p class="lead">Ward-Beck Systems circuits, digitally controlled, wired with Quad Twisted Pair. The audio stays analog; the controls go digital.</p>
   <p>EuroConsole grows out of the 2016|49 <i>Digitally Controlled Analog Surround Sound Panner</i> (DCASSP), built at APK audio and Ward-Beck Systems as a Seneca College project. Every control you touch (encoder, button, fader, LED) is read by a microcontroller. The microcontroller sets digitally controlled analog parts, such as the Maxim DS1882 log-taper potentiometer, which do the work on the signal. The panel never carries audio, so controls can light up, recall and be driven remotely, while the signal path keeps the Ward-Beck sound.</p>
-  <figure class="fig"><img src="PHOTOS/2016%20-%20HUI%20prototype%20cross%20reference.png" alt="2016 HUI prototype: B300 and F300 panels beside the breadboarded prototype"></figure>
+  <figure class="fig"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/PHOTOS/2016%20-%20HUI%20prototype%20cross%20reference.png" alt="2016 HUI prototype: B300 and F300 panels beside the breadboarded prototype"></figure>
   <figcaption>The 2016|49 prototype: B300 and F300 panel drawings, with arrows to the breadboarded encoders, Neopixels, buttons and fader.</figcaption>
   <div class="next"><span></span><a href="#c1616">Next: C1616 at a glance →</a></div>
 </section>
@@ -140,7 +140,7 @@ code { font-size: 14px; }
   <h2>The channel strip: B300 Brain + F300 Fader</h2>
   <p>Two 6HP × 3U modules from <i>HUI front panel REV 4.1</i>. Together they are one channel: 12HP, so 16 strips need three rows of 84HP.</p>
   <div class="cols">
-    <figure class="fig" style="margin:0"><img src="MECHANICAL/HUI%20front%20panel%20REV%204.1.png" alt="B300 and F300 panel drawing"><figcaption>B300 (left) and F300 (right) panels</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/MECHANICAL/HUI%20front%20panel%20REV%204.1.png" alt="B300 and F300 panel drawing"><figcaption>B300 (left) and F300 (right) panels</figcaption></figure>
     <div>
       <h3>B300 Brain</h3>
       <p>The INPUT LED and SEL button, plus four auxiliary controls (SUN, SKY, GRASS, EARTH), each with an encoder, a Neopixel and a push-button. It carries the channel's ESP32-S3.</p>
@@ -157,7 +157,7 @@ code { font-size: 14px; }
   <div class="step">Step 4</div>
   <h2>Input: M480B</h2>
   <p>Each channel starts at an XLR into an <b>M480B input module</b>, redrawn in Eagle by APK in 2021|54 from the Ward-Beck original (LM201 op-amps, a MAT-01 matched pair, discrete output stage). Its <i>fader send</i> and <i>fader return</i> run through the B300/F300 strip, so the digitally controlled level sits inside the M480B's own path. Its M1 output is the channel (CH01–CH16).</p>
-  <p><a href="EAGLE/2021-APK/M480B%20Input%20module.sch">M480B Input module.sch</a> · symbol pins from <code>2026/Engineering/KICAD/M480B.kicad_sym</code></p>
+  <p><a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EAGLE/2021-APK/M480B%20Input%20module.sch">M480B Input module.sch</a> · symbol pins from <code>2026/Engineering/KICAD/M480B.kicad_sym</code></p>
   <div class="next"><a href="#strip">← Channel strip</a><a href="#qtp">Next: QTP wiring →</a></div>
 </section>
 
@@ -172,7 +172,7 @@ code { font-size: 14px; }
     <span class="pair" style="background:var(--earth)">EARTH · 8 / 7</span>
   </div>
   <p>The shell goes to ground. THAT 1246 receivers and THAT 1646 drivers keep the lines balanced end to end. The 2016|49 <b>QTP-BAC 14.1</b> board is the four-channel QTP backplane: RJ45, transformers, XLR and BNC.</p>
-  <figure class="fig"><img src="KICAD/QTP-BAC_14.1/QTP-BAC_14.1.png" alt="QTP-BAC 14.1 board"></figure>
+  <figure class="fig"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/QTP-BAC_14.1/QTP-BAC_14.1.png" alt="QTP-BAC 14.1 board"></figure>
   <div class="next"><a href="#input">← Input</a><a href="#summing">Next: Summing rows →</a></div>
 </section>
 
@@ -210,8 +210,8 @@ code { font-size: 14px; }
   <h2>Patch bay</h2>
   <p>The QTP patch bay puts the inserts and buses on RJ45, normalled through, so one CAT cable patches four channels. It starts from <b>QTP-BITTREE PATCHBAY REV 2.1</b> (2021|54, Gerbers marked "good to go"): a card with top-row and bottom-row QTP that turns a Bittree bay into a QTP bay. <b>QTP-NEUTRIK D-hole</b> mounts a QTP RJ45 in a standard D-hole.</p>
   <div class="cols">
-    <figure class="fig" style="margin:0"><img src="KICAD/QTP-BITTREE_Patchbay_REV2.1/QTP-BITTREE_Patchbay_REV2.1.png" alt="QTP Bittree patchbay card"><figcaption>QTP-BITTREE patchbay REV 2.1</figcaption></figure>
-    <figure class="fig" style="margin:0"><img src="KICAD/QTP-NEUTRIK_D-hole/QTP-NEUTRIK_D-hole.png" alt="QTP Neutrik D-hole"><figcaption>QTP-NEUTRIK D-hole</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/QTP-BITTREE_Patchbay_REV2.1/QTP-BITTREE_Patchbay_REV2.1.png" alt="QTP Bittree patchbay card"><figcaption>QTP-BITTREE patchbay REV 2.1</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/QTP-NEUTRIK_D-hole/QTP-NEUTRIK_D-hole.png" alt="QTP Neutrik D-hole"><figcaption>QTP-NEUTRIK D-hole</figcaption></figure>
   </div>
   <div class="next"><a href="#processing">← Processing</a><a href="#bigvu">Next: Big VU →</a></div>
 </section>
@@ -220,8 +220,8 @@ code { font-size: 14px; }
   <div class="step">Step 9</div>
   <h2>Big VU (RD87): the meter</h2>
   <p>Ward-Beck R&amp;D project <b>RD87</b>, the <i>RD87 LED tower</i> (2015|48). A dual op-amp line input feeds an Arduino, which drives two Neopixel towers of 57 pixels each, with a log scale, calibration and two falling peak dots. REV 5 (2021|54) is both the meter and its driver. In EuroConsole it meters the summing rows; it shows two buses per board, so four buses need two boards or a 4-bar version.</p>
-  <figure class="fig"><img src="KICAD/Big_VU_Meter_REV5/Big_VU_Meter_REV5.png" alt="Big VU Meter REV 5 board"></figure>
-  <p><a href="https://github.com/WardBeckSystems/PRODUCTS.BigVU">PRODUCTS.BigVU</a> · <a href="https://WBSps.ca/2026/PAGES/Big-VU.html">Big VU page</a> · <a href="https://WBSps.ca/2026/siumulation.html?plugin=bigvu">simulator</a> · <a href="SOFTWARE/BigVU/">firmware</a></p>
+  <figure class="fig"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/Big_VU_Meter_REV5/Big_VU_Meter_REV5.png" alt="Big VU Meter REV 5 board"></figure>
+  <p><a href="https://github.com/WardBeckSystems/PRODUCTS.BigVU">PRODUCTS.BigVU</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/Big-VU.html">Big VU page</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=bigvu">simulator</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/SOFTWARE/BigVU/">firmware</a></p>
   <div class="next"><a href="#patch">← Patch bay</a><a href="#boards">Next: Boards →</a></div>
 </section>
 
@@ -239,8 +239,8 @@ code { font-size: 14px; }
     <tr><td>QTP-BITTREE · QTP-NEUTRIK</td><td>34 × 41 · 24 × 27 mm</td><td>patch bay</td></tr>
   </table>
   <div class="cols" style="margin-top:12px">
-    <figure class="fig" style="margin:0"><img src="KICAD/B300_Front/B300_Front.png" alt="B300 front board over its panel"><figcaption>B300 front over its panel</figcaption></figure>
-    <figure class="fig" style="margin:0"><img src="KICAD/F300_Fader/F300_Fader.png" alt="F300 fader board over its panel"><figcaption>F300 fader over its panel</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/B300_Front/B300_Front.png" alt="B300 front board over its panel"><figcaption>B300 front over its panel</figcaption></figure>
+    <figure class="fig" style="margin:0"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/F300_Fader/F300_Fader.png" alt="F300 fader board over its panel"><figcaption>F300 fader over its panel</figcaption></figure>
   </div>
   <div class="next"><a href="#bigvu">← Big VU</a><a href="#editor">Next: Build yours →</a></div>
 </section>
@@ -249,8 +249,8 @@ code { font-size: 14px; }
   <div class="step">Step 11</div>
   <h2>Build your console</h2>
   <p>The console editor builds a specific configuration and writes its KiCad 9 schematic. Each channel is a rack row of real module faces (preamp, EQ, compressor, Aux 1-4, Aux 5-8, M 1-4, fader); click to add or remove modules, then set the summing rows (M1-4, AUX1-8, direct sums). It downloads a hierarchical project: root, channels and one sheet per row, using the archive's own module symbols. The name follows the configuration: 16 × 16 is the C1616.</p>
-  <p><a class="btn" href="EDITOR/index.html">Open the console editor</a></p>
-  <figure class="fig"><img src="EDITOR/editor.png" alt="Console editor"></figure>
+  <p><a class="btn" href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EDITOR/index.html">Open the console editor</a></p>
+  <figure class="fig"><img src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EDITOR/editor.png" alt="Console editor"></figure>
   <div class="next"><a href="#boards">← Boards</a><a href="#sources">Next: Sources &amp; roadmap →</a></div>
 </section>
 
@@ -259,11 +259,11 @@ code { font-size: 14px; }
   <h2>Sources &amp; roadmap</h2>
   <table>
     <tr><th>Folder</th><th>What</th></tr>
-    <tr><td><a href="EAGLE/2016-DCASSP/">EAGLE/2016-DCASSP</a></td><td>Encoder PCB 17.2, QTP-BAC 14.1, DS1882 adapter, VU meter and summing amp, block diagram</td></tr>
-    <tr><td><a href="EAGLE/2021-APK/">EAGLE/2021-APK</a></td><td>M480B, M462B, M466 and its control amp, output amp, Big VU REV 5, QTP-BITTREE, QTP-NEUTRIK</td></tr>
-    <tr><td><a href="KICAD/">KICAD</a></td><td>the converted boards and <code>split_boards.py</code></td></tr>
-    <tr><td><a href="MANUALS/">MANUALS</a></td><td>2016|49 DCASSP final report and schematics</td></tr>
-    <tr><td><a href="MECHANICAL/">MECHANICAL</a> · <a href="GERBERS/">GERBERS</a> · <a href="SOFTWARE/">SOFTWARE</a> · <a href="PHOTOS/">PHOTOS</a></td><td>panels, fader drawing, patchbay Gerbers, Big VU firmware, prototype photo</td></tr>
+    <tr><td><a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EAGLE/2016-DCASSP/">EAGLE/2016-DCASSP</a></td><td>Encoder PCB 17.2, QTP-BAC 14.1, DS1882 adapter, VU meter and summing amp, block diagram</td></tr>
+    <tr><td><a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EAGLE/2021-APK/">EAGLE/2021-APK</a></td><td>M480B, M462B, M466 and its control amp, output amp, Big VU REV 5, QTP-BITTREE, QTP-NEUTRIK</td></tr>
+    <tr><td><a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/KICAD/">KICAD</a></td><td>the converted boards and <code>split_boards.py</code></td></tr>
+    <tr><td><a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/MANUALS/">MANUALS</a></td><td>2016|49 DCASSP final report and schematics</td></tr>
+    <tr><td><a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/MECHANICAL/">MECHANICAL</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/GERBERS/">GERBERS</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/SOFTWARE/">SOFTWARE</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/PHOTOS/">PHOTOS</a></td><td>panels, fader drawing, patchbay Gerbers, Big VU firmware, prototype photo</td></tr>
   </table>
   <h3>Roadmap</h3>
   <ol>
@@ -274,13 +274,13 @@ code { font-size: 14px; }
     <li>QTP patch bay module and Big VU on the ESP32-S3.</li>
     <li>The C1616 frame: rows, power, patch and network control.</li>
   </ol>
-  <p style="font-size:13px;color:var(--muted)">© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · DCASSP design and archive by Anthony Peter Kuzub · <a href="https://WBSps.ca">WBSps.ca</a> · <a href="https://WBSps.Kuzub.com">WBSps.Kuzub.com</a> · <a href="README.md">README</a></p>
+  <p style="font-size:13px;color:var(--muted)">© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · DCASSP design and archive by Anthony Peter Kuzub · <a href="https://WBSps.ca">WBSps.ca</a> · <a href="https://WBSps.Kuzub.com">WBSps.Kuzub.com</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/README.md">README</a></p>
   <div class="next"><a href="#editor">← Build yours</a><a href="#idea">Back to the start ↑</a></div>
 </section>
 </main>
 </div>
-<script src="EDITOR/symbols.js"></script>
-<script src="EDITOR/generator.js"></script>
+<script src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EDITOR/symbols.js"></script>
+<script src="https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/CONSOLE/CONSOLE.EuroConsole/EDITOR/generator.js"></script>
 <script>
 (function () {
   const short = { SUM: 'Sum', INSERT: 'Insert', PATCH: 'Patch', BIGVU: 'Big VU', EQ: 'EQ', COMP: 'Comp', DEESS: 'De-ess', GATE: 'Gate', EMPTY: '' };
